@@ -3,19 +3,19 @@
 **B2B Export Website Engineering, Technical SEO & AI Search (GEO) Architecture for Global Manufacturers and Brands.**  
 专注中国外贸企业与制造品牌的高性能独立站建设、技术 SEO / GEO 架构优化与海外增长转化体系。
 
-- 🌐 Official Website / 官方网站: [nordtrade.site](https://nordtrade.site/en) | [中文官网](https://nordtrade.site/zh)
+- 🌐 Official Website / 官方网站: [B2B Export Website Services](https://nordtrade.site/en) | [NordTrade Official Site (ZH) / 中文官网](https://nordtrade.site/zh)
 - 💼 LinkedIn: [NordTrade](https://www.linkedin.com/company/nordtrade)
 
 ## What We Do / 核心服务
 
 - **Custom B2B Export Websites** — Independent deployment with full corporate ownership of domain, website assets, ad accounts, and exportable inquiry data.  
-  [B2B 外贸独立站建设方案](https://nordtrade.site/zh/b2b-export-website) · [English Overview](https://nordtrade.site/en/b2b-export-website)
+  [B2B 外贸独立站建设方案](https://nordtrade.site/zh/b2b-export-website) · [B2B Export Website Development](https://nordtrade.site/en/b2b-export-website)
 - **Technical SEO & AI Search (GEO)** — Clean crawl architecture, multilingual `hreflang`, structured data, and AI-search-ready content systems.  
-  [外贸 Google SEO 与 GEO 技术优化](https://nordtrade.site/zh/b2b-google-seo) · [English Overview](https://nordtrade.site/en/b2b-google-seo)
+  [外贸 Google SEO 与 GEO 技术优化](https://nordtrade.site/zh/b2b-google-seo) · [B2B Google SEO & GEO](https://nordtrade.site/en/b2b-google-seo)
 - **Google Ads Landing Pages & Conversion Tracking** — High-converting B2B landing pages paired with GA4 conversion tracking and structured RFQ workflows.  
-  [Google Ads 高转化落地页与追踪](https://nordtrade.site/zh/google-ads-landing-page) · [English Overview](https://nordtrade.site/en/google-ads-landing-page)
+  [Google Ads 高转化落地页与追踪](https://nordtrade.site/zh/google-ads-landing-page) · [Google Ads Landing Pages](https://nordtrade.site/en/google-ads-landing-page)
 - **Legacy Website Migration & Speed Optimization** — Performance rebuilds with strict 301 redirect mapping to protect existing search equity.  
-  [外贸老站重构与提速迁移](https://nordtrade.site/zh/website-migration-speed) · [English Overview](https://nordtrade.site/en/website-migration-speed)
+  [外贸老站重构与提速迁移](https://nordtrade.site/zh/website-migration-speed) · [Website Migration & Speed Optimization](https://nordtrade.site/en/website-migration-speed)
 
 ## Industry Solutions & Guides / 行业方案与实战指南
 
@@ -25,4 +25,5 @@
 
 ## Contact / 联系我们
 
-Visit [nordtrade.site/zh/contact](https://nordtrade.site/zh/contact) or [nordtrade.site/en/contact](https://nordtrade.site/en/contact) to request a website architecture and SEO audit.
+Visit [中文咨询](https://nordtrade.site/zh/contact) or [Contact NordTrade (EN)](https://nordtrade.site/en/contact) to request a website architecture and SEO audit.
+
